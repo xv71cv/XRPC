@@ -1,0 +1,7 @@
+config.json
+rpc.log
+*.old*.exe
+dist/*.old*.exe
+tests/*.exe
+bin/
+obj/

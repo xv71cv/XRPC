@@ -1,0 +1,2 @@
+ca50adeead6eacb2f75c3f9db2fef385ddf0491643a276cdc4073335611a04f3  XRPC.exe
+ab9aa8d4330b6a66dca2cf858ef0211894491cd4659e99447b464b7a8df57de8  XRPC-Windows-x64.zip
